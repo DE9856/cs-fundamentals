@@ -1,13 +1,13 @@
 #  CS Fundamentals
 
 <p align="center">
-  <b>From Theory → Implementation ⚙️ | Data Structures • OS • Algorithms • AI • Web • SQL</b>
+  <b>From Theory → Implementation ⚙️ | Data Structures • OS • Algorithms • AI • Networking • Web • SQL</b>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Systems%20%2B%20Core%20CS-blue" />
   <img src="https://img.shields.io/badge/Approach-Implementation%20Driven-orange" />
-  <img src="https://img.shields.io/badge/Languages-C%20%7C%20Java%20%7C%20Python%20%7C%20JavaScript%20%7C%20SQL-green" />
+  <img src="https://img.shields.io/badge/Languages-C%20%7C%20Java%20%7C%20Python%20%7C%20JavaScript%20%7C%20SQL%20%7C%20Tcl-green" />
 </p>
 
 ---
@@ -28,42 +28,15 @@ Unlike theoretical notes, this repo focuses on:
 ```
 cs-fundamentals/
 ├── C-Programming/
-│   ├── data-structures/         # Linked lists, stacks, queues, trees, hashing, graphs, expression parsing
-│   ├── ADA/                     # Analysis & Design of Algorithms
-│   │   ├── Sorting Algorithms/  # Bubble, merge, quick, selection sort
-│   │   ├── Searching Algorithms/# Linear & binary search
-│   │   ├── Graph/               # Dijkstra, Prim's, Kruskal's, Floyd-Warshall, topological sort
-│   │   ├── Knapsack/            # 0/1 and fractional knapsack
-│   │   └── Backtracking/        # N-Queens, sum of subsets
-│   └── operating-systems/       # OS concepts implemented in C
-│       ├── scheduling-algorithms/       # FCFS, SJF, Priority, Round Robin
-│       ├── page-replacement-algorithms/ # FIFO, LRU
-│       ├── disk-scheduling-algorithms/  # SCAN
-│       ├── contigous_memory_allocation/ # First/Best/Worst fit
-│       ├── file-organisation-techniques/# Single & double level directories
-│       ├── ipc/                         # FIFO-based inter-process communication
-│       └── (Banker's algorithm, fork/execl, producer-consumer, file allocation)
-│
-├── Java-Programming/
-│   ├── DSA&ADA/                       # Sorting/searching algorithms, stack, matrix ops
-│   ├── OOPS Concepts/                 # Classes, inheritance, polymorphism, abstraction, interfaces, nested classes
-│   ├── Exception Handling/            # Custom & chained exceptions
-│   ├── Multithreading/                # Thread class, Runnable, synchronization
-│   └── Java Collections Framework/    # ArrayList & HashMap operations
-│
-├── Python-Programming/
-│   ├── AI/          # Classic AI search & logic: A*, AO*, 8-Queens, TSP, Water Jug, Missionaries & Cannibals, FOPL, forward/backward chaining, Tic-Tac-Toe
-│   └── Basics/      # Core Python exercises: recursion, number theory, string processing, file I/O, stats, OOP basics
-│
-├── JavaScript-Programming/  # Node.js, REST APIs, MongoDB CRUD, authentication, cookies, DOM/objects
-│
-├── SQL/                     # Numbered SQL query exercises (1.sql–6.sql)
-│
-├── Computer-Networking/     # NS2/Tcl network simulation labs (queue limits, congestion, ping delay)
-│
-├── index.html               # Standalone interactive visualization page — content swapped out per whatever topic is being presented
-│
-└── README.md
+│   ├── data-structures/      # Linked lists, stacks, queues, trees, hashing, graphs
+│   ├── ADA/                  # Sorting, searching, graphs, knapsack, backtracking
+│   └── operating-systems/    # Scheduling, memory, paging, disk, IPC, file systems
+├── Java-Programming/         # OOP, exceptions, multithreading, collections, DSA
+├── Python-Programming/       # AI search & logic, Python basics
+├── JavaScript-Programming/   # Node.js, REST APIs, MongoDB, auth, cookies
+├── SQL/                      # Queries, triggers, cursors, PL/SQL
+├── Computer-Networking/      # NS2 simulations, CRC, UDP client/server
+└── index.html                # Interactive visualization page (topic changes per presentation)
 ```
 
 ---
@@ -76,8 +49,8 @@ cs-fundamentals/
 - **Object-Oriented Programming** — Java OOP, exception handling, multithreading, collections
 - **Artificial Intelligence** — classic search and logic-based problem solving in Python
 - **Web / Backend Development** — Node.js REST APIs, MongoDB CRUD, authentication, cookies
-- **Databases** — SQL query practice
-- **Computer Networking** — NS2/Tcl simulations of queueing, congestion, and ping-delay scenarios
+- **Databases** — SQL queries, aggregates, triggers, cursors, and PL/SQL blocks
+- **Computer Networking** — NS2/Tcl simulations of queueing, congestion, and ping delay; CRC error detection and UDP client/server communication in Java
 
 ---
 
@@ -116,7 +89,7 @@ To build a strong foundation for:
 
 ##  Highlight
 
-> This repository reflects a focus on understanding **how things work internally**, not just solving problems — spanning low-level systems code up through applied AI and full-stack basics.
+> This repository reflects a focus on understanding **how things work internally**, not just solving problems — spanning low-level systems code up through networking, applied AI and full-stack basics.
 
 ---
 
