@@ -22,7 +22,7 @@ public class RSA{
     System.out.println("Encrypted: ");
     for(char ch:msg.toCharArray()){
       BigInteger c = BigInteger.valueOf(ch).modPow(e,n);
-      System.out.println(c+" ");
+      System.out.print(c+" ");
       dec+=(char)c.modPow(d,n).intValue();
     }
     System.out.println("\nDecrypted: "+dec);
